@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  color: #333;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+
+  background-color: #faf1e9;
+  display: block; /* permite flujo normal y scroll */
+  padding: 0 10px;
+  min-height: 100%; /* que crezca con el contenido */
+  margin: 0;
+
+  /*
+  background-color: #f4f4f4;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 0 10px;
+  overflow: hidden; 
+  */
+}
+
+/* Contenedor de la tabla: adaptá el selector si tenés una clase específica */
+.table-scrollbar {
+  overflow: auto;
+}
+
+/* WebKit: Chrome, Edge, Safari */
+.table-scrollbar::-webkit-scrollbar {
+  height: 12px; /* alto para horizontal */
+  background: transparent;
+}
+
+.table-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.table-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.8); /* blanco semiopaco */
+  border-radius: 6px;
+  border: 3px solid transparent; /* espacio interior para que no se vea tan grueso */
+  background-clip: content-box;
+}
+
+.table-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+/* Firefox */
+.table-scrollbar {
+  scrollbar-width: thin; /* opcional: 'auto' o 'thin' */
+  scrollbar-color: rgba(255,255,255,0.8) transparent; /* thumb y track */
+}
+
+
+
+
+h3 {
+  font-size: 28px;
+  text-align: center;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 20px;
+  padding: 8px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+.col {
+  font-size: 15px;
+}
+
+span {
+  font-size: 12px;
+}
+
+.card {
+  border: none;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-control:hover, .form-select:hover {
+  background-color: #f0f0f0;
+}
+
+.form-control[type="number"]::-webkit-inner-spin-button,
+.form-control[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#root {
+  /*max-width: 1280px;*/
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.btn {
+  font-size: 0.8rem;
+  padding: 10px 15px;
+  margin-top: 10px;
+  margin-left: auto;
+  border: none;
+  color: #fff;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  width: auto;
+  background-color: #BCD7AA;
+}
+
+.btn:hover {
+  background-color: #97B682;
+}
